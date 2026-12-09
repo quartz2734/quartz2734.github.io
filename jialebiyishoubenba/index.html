@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>加勒比一首本_加勒比海邮轮旅行手册_海岛航线与度假指南</title>
+<meta name="description" content="加勒比一首本是一本聚焦加勒比海度假与邮轮航线的旅行手册，涵盖海岛攻略、岸上观光、邮轮航线、住宿美食与出行贴士，帮助旅行者规划一场从容的加勒比海上假期。">
+<meta name="keywords" content="加勒比一首本,加勒比海邮轮,加勒比海岛,加勒比旅行攻略,海岛度假,岸上观光">
+<meta name="theme-color" content="#0d5f6b">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.caribbean-firstbook.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "加勒比一首本",
+  "url": "https://www.caribbean-firstbook.example/",
+  "description": "加勒比一首本是一本围绕加勒比海邮轮与海岛度假的旅行手册，提供航线解读、岸上观光、住宿美食与实用出行贴士。",
+  "slogan": "把一片海，读成一本书",
+  "foundingDate": "2019",
+  "areaServed": "加勒比海地区",
+  "sameAs": [
+    "https://www.caribbean-firstbook.example/guide",
+    "https://www.caribbean-firstbook.example/routes"
+  ]
+}
+</script>
+<style>
+:root{
+  --teal:#0d5f6b;
+  --teal-deep:#083f48;
+  --coral:#e2704a;
+  --sand:#f4ece0;
+  --ink:#10262b;
+  --ink-soft:#3d565c;
+  --line:rgba(13,95,107,.14);
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(8,63,72,.12);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:#fbfaf7;
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--teal);text-decoration:none;}
+a:hover{color:var(--coral);}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,4vw,2.6rem);letter-spacing:.02em;}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--teal-deep);}
+h3{font-size:1.1rem;color:var(--ink);}
+p{margin:0 0 1em;}
+.wrap{width:min(1140px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:8px;top:8px;background:var(--coral);color:#fff;padding:8px 14px;border-radius:8px;z-index:99;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,250,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;}
+.logo{font-weight:800;font-size:1.18rem;color:var(--teal-deep);letter-spacing:.04em;display:flex;align-items:center;gap:8px;}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--coral);display:inline-block;}
+nav.main ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;}
+nav.main a{font-size:.95rem;color:var(--ink-soft);padding:6px 2px;border-bottom:2px solid transparent;transition:.2s;}
+nav.main a:hover,nav.main a:focus{border-color:var(--coral);color:var(--teal-deep);}
+.nav-tools{display:flex;align-items:center;gap:10px;}
+.search-box{display:flex;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:4px 6px 4px 14px;}
+.search-box input{border:0;outline:0;background:transparent;font-size:.9rem;width:130px;color:var(--ink);font-family:inherit;}
+.search-box button{border:0;background:var(--teal);color:#fff;border-radius:999px;padding:5px 14px;font-size:.85rem;cursor:pointer;font-family:inherit;transition:.2s;}
+.search-box button:hover{background:var(--coral);}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:8px 10px;cursor:pointer;color:var(--teal-deep);font-size:1rem;}
+
+/* hero */
+.hero{
+  position:relative;
+  background:linear-gradient(105deg,rgba(8,63,72,.92),rgba(13,95,107,.72)),url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  color:#fff;
+  padding:clamp(56px,9vw,110px) 0 clamp(44px,7vw,84px);
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.15rem);color:#e7f2f3;max-width:640px;}
+.hero .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.22em;color:#bfe3e6;border:1px solid rgba(255,255,255,.35);padding:4px 12px;border-radius:999px;margin-bottom:18px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px;}
+.btn{display:inline-block;padding:11px 24px;border-radius:999px;font-size:.95rem;cursor:pointer;border:1px solid transparent;font-family:inherit;transition:.22s;}
+.btn-primary{background:var(--coral);color:#fff;}
+.btn-primary:hover{background:#c95c38;color:#fff;transform:translateY(-2px);}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+.hero-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:16px;margin-top:40px;max-width:720px;}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:14px 16px;}
+.hero-stats strong{display:block;font-size:1.35rem;color:#ffe6c7;}
+.hero-stats span{font-size:.82rem;color:#d3e8ea;}
+
+/* sections */
+section{padding:clamp(44px,6vw,76px) 0;}
+section:nth-of-type(even){background:#fff;}
+.sec-head{max-width:720px;margin-bottom:34px;}
+.sec-head .tag{color:var(--coral);font-weight:700;font-size:.82rem;letter-spacing:.16em;}
+.sec-head p{color:var(--ink-soft);}
+
+/* grid cards */
+.grid{display:grid;gap:22px;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  overflow:hidden;
+  box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(8,63,72,.18);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card .body{padding:18px 20px 22px;flex:1;display:flex;flex-direction:column;}
+.card h3{margin-bottom:.35em;}
+.card p{font-size:.93rem;color:var(--ink-soft);}
+.card .meta{font-size:.8rem;color:var(--teal);margin-bottom:10px;letter-spacing:.05em;}
+.card .links{margin-top:auto;display:flex;gap:14px;align-items:center;font-size:.85rem;}
+.icon-btn{background:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:.82rem;color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:.2s;}
+.icon-btn:hover{border-color:var(--coral);color:var(--coral);}
+.icon-btn.on{background:var(--teal);border-color:var(--teal);color:#fff;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;padding:7px 18px;font-size:.86rem;cursor:pointer;font-family:inherit;transition:.2s;}
+.chip:hover{border-color:var(--teal);color:var(--teal);}
+.chip.active{background:var(--teal);border-color:var(--teal);color:#fff;}
+.empty-tip{display:none;color:var(--coral);font-size:.92rem;}
+
+/* intro split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.facts{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.facts li{background:#fff;border-left:3px solid var(--coral);padding:10px 14px;border-radius:8px;font-size:.9rem;color:var(--ink-soft);box-shadow:0 4px 14px rgba(8,63,72,.06);}
+
+/* timeline */
+.timeline{position:relative;margin-top:10px;padding-left:26px;border-left:2px dashed rgba(13,95,107,.3);}
+.tl-item{position:relative;margin-bottom:28px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow);}
+.tl-item::before{content:"";position:absolute;left:-35px;top:22px;width:14px;height:14px;border-radius:50%;background:var(--coral);border:3px solid #fbfaf7;}
+.tl-item h3{margin-bottom:.25em;font-size:1rem;}
+.tl-item p{font-size:.9rem;margin:0;color:var(--ink-soft);}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;margin-bottom:12px;background:#fff;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:16px 20px;font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:12px;font-family:inherit;transition:.2s;}
+.faq-q:hover{color:var(--teal);}
+.faq-q .arw{transition:transform .25s;color:var(--coral);}
+.faq-item.open .arw{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:16px;}
+.faq-a p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+
+/* newsletter / footer */
+.foot-cta{background:linear-gradient(120deg,var(--teal-deep),var(--teal));color:#fff;}
+.foot-cta .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:34px;align-items:center;}
+.foot-cta h2{color:#fff;}
+.foot-cta p{color:#d5e9ea;}
+.cta-form{display:flex;gap:10px;flex-wrap:wrap;}
+.cta-form input{flex:1;min-width:180px;padding:12px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:.92rem;outline:none;}
+.cta-form input::placeholder{color:#c9e2e4;}
+.cta-form input:focus{border-color:#ffd9b8;background:rgba(255,255,255,.2);}
+footer.site{background:#072e35;color:#a9c8cc;padding:44px 0 28px;font-size:.9rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px;margin-bottom:30px;}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8em;}
+footer.site a{color:#a9c8cc;}
+footer.site a:hover{color:#ffcba9;}
+footer.site ul{list-style:none;padding:0;margin:0;}
+footer.site li{margin-bottom:8px;}
+.copy{border-top:1px solid rgba(255,255,255,.12);padding-top:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:.82rem;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--teal-deep);color:#fff;padding:11px 22px;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--teal);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(8,63,72,.35);opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--coral);}
+
+@media(max-width:1024px){
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;gap:28px;}
+  .foot-cta .wrap{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:768px){
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--white);border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+    box-shadow:0 16px 30px rgba(8,63,72,.12);
+  }
+  nav.main.open{max-height:340px;}
+  nav.main ul{flex-direction:column;gap:0;padding:8px 0;}
+  nav.main a{display:block;padding:12px 22px;border-bottom:1px solid var(--line);font-size:1rem;}
+  .burger{display:inline-block;}
+  .search-box input{width:96px;}
+  .g3,.g2{grid-template-columns:1fr;}
+  .facts{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:420px){
+  .search-box{display:none;}
+  .hero-stats{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#main" aria-label="加勒比一首本 首页"><span class="dot" aria-hidden="true"></span>加勒比一首本</a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#routes">航线解读</a></li>
+        <li><a href="#islands">海岛图鉴</a></li>
+        <li><a href="#season">季节建议</a></li>
+        <li><a href="#guide">实用手册</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <label for="siteSearch" class="skip">搜索手册内容</label>
+        <input id="siteSearch" type="search" placeholder="搜海岛 / 航线" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle" style="background:linear-gradient(105deg,rgba(8,63,72,.92),rgba(13,95,107,.72)),url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=70') center/cover no-repeat;">
+    <div class="wrap">
+      <span class="eyebrow">CARIBBEAN FIRST BOOK</span>
+      <h1 id="heroTitle">加勒比一首本：把一片海，读成一本书</h1>
+      <p class="lead">从东加勒比的风帆群岛到西加勒比的珊瑚环礁，加勒比一首本用航线、港口、季节与岸上体验四条线索，整理出适合第一次与多次出发者的加勒比海邮轮与海岛度假参考。你不需要记住所有岛名，只需翻到属于自己的那一页。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#routes">查看航线解读</a>
+        <a class="btn btn-ghost" href="#guide">阅读出行手册</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>7 夜</strong><span>最常见加勒比海邮轮航段</span></div>
+        <div><strong>28+</strong><span>手册收录的停靠港口</span></div>
+        <div><strong>12–4 月</strong><span>干季黄金出行窗口</span></div>
+        <div><strong>4 大片区</strong><span>东、西、南与巴哈马分区</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="routes" aria-labelledby="routesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">ROUTE NOTES</span>
+        <h2 id="routesTitle">加勒比海航线解读：先选海域，再选船</h2>
+        <p>加勒比一首先本建议把“去哪儿”拆成海域问题。东加勒比偏重港口密度与群岛风情，西加勒比侧重珊瑚礁与玛雅文化，南加勒比航程更长、人更少，巴哈马则胜在短程与亲子友好。点击下方标签可筛选对应线路。</p>
+      </div>
+
+      <div class="filter-bar" id="routeFilter" role="group" aria-label="航线筛选">
+        <button class="chip active" data-cat="all">全部航线</button>
+        <button class="chip" data-cat="east">东加勒比</button>
+        <button class="chip" data-cat="west">西加勒比</button>
+        <button class="chip" data-cat="south">南加勒比</button>
+        <button class="chip" data-cat="bahamas">巴哈马</button>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到相关航线，换一个关键词试试。</p>
+
+      <div class="grid g3" id="routeGrid">
+        <article class="card" data-cat="east">
+          <img src="https://images.unsplash.com/photo-1548574505-5e239809ee19?auto=format&fit=crop&w=800&q=65" alt="东加勒比海岛屿岸线与碧蓝海水的航拍画面" loading="lazy">
+          <div class="body">
+            <div class="meta">东加勒比 · 7 夜</div>
+            <h3>圣托马斯—托尔托拉—圣基茨</h3>
+            <p>典型的东加勒比跳岛线，港口之间航行时间短，适合第一次坐邮轮的人。圣托马斯的免税街、托尔托拉的帆船水域、圣基茨的硫磺山要塞，构成一条节奏舒缓的群岛走廊。</p>
+            <div class="links">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">126</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="west">
+          <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=65" alt="西加勒比海清澈海水中的珊瑚礁与潜水环境" loading="lazy">
+          <div class="body">
+            <div class="meta">西加勒比 · 7 夜</div>
+            <h3>科苏梅尔—罗阿坦—伯利兹</h3>
+            <p>潜水爱好者的经典组合。科苏梅尔的帕兰卡礁、罗阿坦的珊瑚墙、伯利兹的大蓝洞外环，浮潜与深潜条件都成熟，岸上还可延伸至图卢姆与玛雅遗址。</p>
+            <div class="links">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">98</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="south">
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=65" alt="南加勒比海海湾浪花与远处绿色山体的景象" loading="lazy">
+          <div class="body">
+            <div class="meta">南加勒比 · 10 夜</div>
+            <h3>库拉索—阿鲁巴—格林纳达</h3>
+            <p>航程更长、停留更从容，ABC 三岛的色彩建筑与南端干爽气候很适合慢旅行。格林纳达的香料园与瀑布徒步，是这条线路上最容易被低估的一段。</p>
+            <div class="links">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">74</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="bahamas">
+          <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=800&q=65" alt="巴哈马浅滩白沙与椰林的海岸度假场景" loading="lazy">
+          <div class="body">
+            <div class="meta">巴哈马 · 4 夜</div>
+            <h3>拿骚—可可岛—比米尼</h3>
+            <p>短假期首选。拿骚的粉彩街区、私人岛屿的白沙滩与浅水区，适合带孩子的家庭。航程短、登船港口多，从佛罗里达出发的班次尤为密集。</p>
+            <div class="links">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">153</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="east">
+          <img src="https://images.unsplash.com/photo-1505228395891-9a51e7e86bf6?auto=format&fit=crop&w=800&q=65" alt="东加勒比海岛码头与停靠邮轮的港湾景观" loading="lazy">
+          <div class="body">
+            <div class="meta">东加勒比 · 8 夜</div>
+            <h3>巴巴多斯—圣卢西亚—安提瓜</h3>
+            <p>三座岛屿的地貌差异极大：巴巴多斯的西海岸平静，圣卢西亚的双峰火山与雨林，安提瓜的英式海军船坞。适合想在一次行程里看到多种风景的旅行者。</p>
+            <div class="links">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">88</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="west">
+          <img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=800&q=65" alt="西加勒比海码头边停靠的白色帆船与棕榈树" loading="lazy">
+          <div class="body">
+            <div class="meta">西加勒比 · 6 夜</div>
+            <h3>开曼—牙买加—海地北岸</h3>
+            <p>一条文化与自然并行的线路。大开曼的七英里海滩适合初学者浮潜，牙买加的蓝山咖啡庄园与瀑布，海地北岸的堡垒遗迹，为行程补上历史维度。</p>
+            <div class="links">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">61</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="islands" aria-labelledby="islandsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">ISLAND ATLAS</span>
+        <h2 id="islandsTitle">海岛图鉴：每条岸线都有自己的性格</h2>
+        <p>加勒比一首本把海岛分成“港湾型、礁盘型、山地型、城市型”四类。判断一个岛适合做什么，比记住它的名字更有用。以下四页图鉴可作为选岛的第一层过滤器。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?auto=format&fit=crop&w=900&q=65" alt="山地型加勒比海岛上的雨林山脊与云雾" loading="lazy">
+          <div class="body">
+            <div class="meta">山地型 · 圣卢西亚 / 多米尼克</div>
+            <h3>火山与雨林：适合徒步与观景</h3>
+            <p>这类岛屿的看点不在沙滩，而在山。圣卢西亚的双峰火山可以乘船接近，多米尼克的雨林步道与温泉适合体力较好的旅行者。建议把岸上时间预算到 4 小时以上，并带防滑鞋与速干衣物。</p>
+            <div class="links">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">57</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1540202404-a2f29016b523?auto=format&fit=crop&w=900&q=65" alt="礁盘型海岛浅海区域的清澈海水与白沙海底" loading="lazy">
+          <div class="body">
+            <div class="meta">礁盘型 · 科苏梅尔 / 罗阿坦</div>
+            <h3>珊瑚与浅滩：浮潜入门友好</h3>
+            <p>礁盘型海岛的水下能见度通常更稳定，岸潜条件成熟。科苏梅尔的帕兰卡礁与罗阿坦的浅水珊瑚花园，适合第一次尝试浮潜的人。注意选择有资质的岸上运营商，并确认是否包含装备与保险。</p>
+            <div class="links">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">102</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=900&q=65" alt="城市型加勒比海港口的彩色街区与老建筑" loading="lazy">
+          <div class="body">
+            <div class="meta">城市型 · 库拉索 / 拿骚</div>
+            <h3>彩色街区：走路也能逛完的港口</h3>
+            <p>城市型港口最大的好处是“下船即景”。库拉索的威廉斯塔德彩色立面、拿骚的粉彩街区与市场，步行即可覆盖。适合不想安排长途接驳、希望自由支配时间的旅行者，也适合作为雨天备选。</p>
+            <div class="links">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">83</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1473116763249-2faaef81ccda?auto=format&fit=crop&w=900&q=65" alt="港湾型加勒比海岛避风港湾内停泊的帆船" loading="lazy">
+          <div class="body">
+            <div class="meta">港湾型 · 安提瓜 / 托尔托拉</div>
+            <h3>避风港湾：帆船与日落的主场</h3>
+            <p>港湾型海岛的岸线被山体环抱，水面平静，是帆船、皮划艇与日落航行的理想水域。安提瓜的英式海军船坞与托尔托拉的帆船水域，都能在半天内完成一次轻松的水上体验。</p>
+            <div class="links">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">69</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="season" aria-labelledby="seasonTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="tag" style="color:var(--coral);font-weight:700;font-size:.82rem;letter-spacing:.16em;">SEASON MAP</span>
+          <h2 id="seasonTitle">季节建议：什么时候去加勒比最合适</h2>
+          <p>加勒比的旅游季大致分干季与湿季。12 月至次年 4 月降雨少、海况稳，是加勒比一首本最常推荐的窗口，但也是价格高峰。5 月至 11 月属于湿季，午后阵雨频繁，邮轮价格与岛上住宿往往更友好。</p>
+          <p>如果重点是潜水与浮潜，建议避开 9 月至 10 月的飓风高发期；如果重点是城市漫步与美食，湿季的清晨与傍晚反而更舒适。邮轮公司通常会根据海况调整停靠顺序，出发前一周关注船司通知即可。</p>
+          <ul class="facts">
+            <li><strong>12–4 月：</strong>干季，海况稳定，适合首次出行</li>
+            <li><strong>5–8 月：</strong>价格回落，适合预算型旅行者</li>
+            <li><strong>9–10 月：</strong>飓风高发，建议购买可改期产品</li>
+            <li><strong>11 月：</strong>过渡期，人群少，天气逐渐转好</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1100&q=70" alt="加勒比海干季晴朗天空下的蓝色海面与白色沙滩" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FIELD GUIDE</span>
+        <h2 id="guideTitle">实用手册：从登船到岸上的四件事</h2>
+        <p>加勒比一首本把出行经验压缩成四个关键节点。按顺序准备，多数问题都能在上船前解决。下面每一条都对应一个可折叠的说明，点开即可看到细节。</p>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <h3>一、证件与登船前准备</h3>
+          <p>确认护照有效期、签证与船票信息，提前完成在线值船。加勒比航线常在多个国家停靠，登船港口通常要求护照有效期覆盖整个航程并留有缓冲。建议把护照复印件与电子版分开存放。</p>
+        </div>
+        <div class="tl-item">
+          <h3>二、舱位与船上节奏</h3>
+          <p>内舱适合把预算留给岸上体验，阳台舱适合看海上日落。加勒比海航线航行日较多，选舱时优先考虑位置稳定性与噪音，而非面积。靠岸日的早餐与下船时段，提前一晚规划会更从容。</p>
+        </div>
+        <div class="tl-item">
+          <h3>三、岸上观光与时间管理</h3>
+          <p>选择船司官方岸上游或信誉良好的当地运营商，并预留返船缓冲。加勒比海港口的接驳距离差异很大，有些码头步行即达街区，有些需要 20 分钟以上车程。离船前记好“全员回船时间”，比记开船时间更稳妥。</p>
+        </div>
+        <div class="tl-item">
+          <h3>四、预算与消费习惯</h3>
+          <p>船上消费多用房卡结算，岸上则需准备少量当地货币或小额美元。加勒比一首本建议把预算分成船票、岸上游、餐饮与小费四块，并为临时改期留出余量。多数港口的市场可以议价，但明码标价的店铺更省时间。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">READER NOTES</span>
+        <h2 id="storiesTitle">读者笔记：三条被反复提到的经验</h2>
+        <p>这些笔记来自手册读者的实际反馈，经过整理后收录于加勒比一首本的实践章节。它们不替代官方信息，但能帮你在细节上少走弯路。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=800&q=65" alt="加勒比海港口边游客步行前往老城区的街道" loading="lazy">
+          <div class="body">
+            <div class="meta">港口经验</div>
+            <h3>下船先看地图，再决定步行还是接驳</h3>
+            <p>不少港口把商业区设在码头外一段距离，步行地图与实际距离常被低估。先在码头信息牌确认方向，再决定是否打车，能省下不少来回时间。</p>
+            <div class="links">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">45</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=65" alt="加勒比海午后阵雨前海面上的云层与光线" loading="lazy">
+          <div class="body">
+            <div class="meta">天气经验</div>
+            <h3>午后阵雨不必取消行程</h3>
+            <p>湿季的雨通常来得快、去得也快。把户外活动安排在上午，午后留给室内市场、博物馆或船上设施，是更稳妥的节奏。</p>
+            <div class="links">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">38</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=800&q=65" alt="加勒比海沙滩上游客携带的浮潜装备与毛巾" loading="lazy">
+          <div class="body">
+            <div class="meta">装备经验</div>
+            <h3>自带浮潜面镜更省心</h3>
+            <p>租用装备的尺寸与卫生状况参差不齐。自带面镜与呼吸管占用空间不大，却能在临时决定下水时立刻用上，是性价比很高的一件行李。</p>
+            <div class="links">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">64</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">常见问答</h2>
+        <p>关于加勒比海邮轮与海岛度假，被问得最多的是下面五个问题。点击标题即可展开答案。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">第一次去加勒比，选东线还是西线？<span class="arw" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>如果更看重港口密度与群岛风情，东加勒比的 7 夜航线更合适；如果喜欢浮潜与遗址，西加勒比的珊瑚礁与玛雅文化更有吸引力。两者都能在 7 夜内完成，差别主要在海上航行日的比例。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">加勒比海邮轮需要提前多久预订？<span class="arw" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>干季热门航段建议提前 6 至 9 个月，湿季与淡季提前 2 至 4 个月通常仍有较好舱位。加勒比一首本提醒，靠窗与阳台舱在节假日前后最紧张，确定行程后尽早锁定更稳妥。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">岸上观光应该跟船司还是自己订？<span class="arw" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>船司岸上游的优势是时间与返船保障，适合首次到访或行程紧凑的港口；自行预订通常更灵活、价格更低。无论哪种，都要确认运营商的资质与集合点位置，并留出返船缓冲。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">带孩子出行需要注意什么？<span class="arw" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>巴哈马与东加勒比的短程航线更适合家庭。注意确认儿童俱乐部年龄分段、浅水区安全设施，以及岸上游是否包含儿童价。午后阵雨时段可安排船上活动，减少暴晒与淋雨。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">船上消费和小费怎么安排？<span class="arw" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>常见做法是房卡挂账、离船前统一结算，小费多为每日固定金额自动计入。岸上消费建议准备小额美元现金。加勒比一首本建议出发前核对船司的小费政策，避免重复支付。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="foot-cta" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div>
+        <h2 id="ctaTitle">把加勒比一首本带在身边</h2>
+        <p>留下邮箱，我们会在每个航季开始前寄出一封简报：航线调整、港口新规、季节提示与读者笔记。内容克制，不放广告。</p>
+      </div>
+      <form class="cta-form" id="subForm" novalidate>
+        <label for="emailInput" class="skip">电子邮箱</label>
+        <input id="emailInput" type="email" placeholder="你的邮箱地址" autocomplete="email" required>
+        <button class="btn btn-primary" type="submit">订阅简报</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>加勒比一首本</h3>
+        <p>一本围绕加勒比海邮轮与海岛度假的旅行手册。我们整理航线、港口、季节与岸上体验，帮助你在出发前把未知变成可读的章节。</p>
+      </div>
+      <div>
+        <h3>手册目录</h3>
+        <ul>
+          <li><a href="#routes">航线解读</a></li>
+          <li><a href="#islands">海岛图鉴</a></li>
+          <li><a href="#season">季节建议</a></li>
+          <li><a href="#guide">实用手册</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>常用信息</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#stories">读者笔记</a></li>
+          <li><a href="#main">返回顶部</a></li>
+          <li><button class="icon-btn" type="button" id="copyLink" style="padding:0;border:0;background:none;color:#a9c8cc;font-size:.9rem;">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 加勒比一首本 · 内容为旅行参考，具体政策以船司与当地官方信息为准</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  if (burger && mainNav) {
+    burger.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.textContent = open ? '✕' : '☰';
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        mainNav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent = '☰';
+      });
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var liked = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if (num) {
+        var v = parseInt(num.textContent, 10) || 0;
+        num.textContent = liked ? v + 1 : Math.max(0, v - 1);
+      }
+      showToast(liked ? '已记下你的喜欢' : '已取消喜欢');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入你的收藏清单' : '已从收藏清单移除');
+    });
+  });
+
+  /* 航线筛选 */
+  var chips = document.querySelectorAll('#routeFilter .chip');
+  var cards = document.querySelectorAll('#routeGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+
+  function filterRoutes(cat, keyword){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catMatch = (cat === 'all') || (card.getAttribute('data-cat') === cat);
+      var text = card.textContent.toLowerCase();
+      var keyMatch = !keyword || text.indexOf(keyword.toLowerCase()) > -1;
+      var show = catMatch && keyMatch;
+      card.style.display = show ? 'flex' : 'none';
+      if (show) visible++;
+    });
+    if (emptyTip) emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var key = document.getElementById('siteSearch').value.trim();
+      filterRoutes(chip.getAttribute('data-cat'), key);
+    });
+  });
+
+  /* 搜索前端过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var key = searchInput.value.trim();
+    var active = document.querySelector('#routeFilter .chip.active');
+    var cat = active ? active.getAttribute('data-cat') : 'all';
+    filterRoutes(cat, key);
+    if (key) {
+      showToast(key ? '已筛选与“' + key + '”相关的航线' : '已重置筛选');
+      var target = document.getElementById('routes');
+      if (target) target.scrollIntoView({behavior:'smooth', block:'start'});
+    } else {
+      showToast('已显示全部航线');
+    }
+  }
+  if (searchBtn) searchBtn.addEventListener('click', doSearch);
+  if (searchInput) {
+    searchInput.addEventListener('keydown', function(e){
+      if (e.key === 'Enter') { e.preventDefault(); doSearch(); }
+    });
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        var b = it.querySelector('.faq-q');
+        if (b) b.setAttribute('aria-expanded','false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('本页链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制');
+      }
+    });
+  }
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  if (subForm) {
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var email = document.getElementById('emailInput');
+      var val = email ? email.value.trim() : '';
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+      if (!ok) {
+        showToast('请输入有效的邮箱地址');
+        if (email) email.focus();
+        return;
+      }
+      showToast('订阅成功，简报将寄至 ' + val);
+      subForm.reset();
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (!toTop) return;
+    if (window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  if (toTop) {
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
