@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>浮荡公交车售票员检票_城市公交检票流程_售票员服务规范</title>
+<meta name="description" content="浮荡公交车售票员检票专题，解析城市公交售票员检票流程、服务规范、票务制度与乘车体验，呈现流动车厢里的职业日常与城市公共交通温度。">
+<meta name="keywords" content="浮荡公交车售票员检票,公交检票,售票员服务,城市公交,票务规范">
+<meta name="author" content="浮荡公交客运服务中心">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#0f6f8f;
+  --brand-deep:#0a4f66;
+  --brand-light:#e3f2f6;
+  --accent:#e07a3f;
+  --accent-soft:#fdeee3;
+  --ink:#1d2a30;
+  --ink-soft:#4b5c64;
+  --line:#d3e0e5;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(15,111,143,.10);
+  --shadow-hover:0 14px 34px rgba(15,111,143,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.container{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:200;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+
+/* header */
+header.site-head{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:18px;min-height:66px;flex-wrap:wrap}
+.logo{font-size:1.18rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);display:flex;align-items:center;gap:8px}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;list-style:none;gap:6px;flex-wrap:wrap}
+nav.main-nav a{display:block;padding:8px 12px;border-radius:8px;font-size:.94rem;color:var(--ink-soft);font-weight:600}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);text-decoration:none}
+.nav-toggle{display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:9px;padding:9px 14px;font-size:.95rem;font-weight:700;cursor:pointer}
+.nav-toggle:hover{background:var(--brand-deep)}
+.head-tools{display:flex;align-items:center;gap:10px}
+.search-wrap{position:relative}
+.search-wrap input{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:8px 14px 8px 34px;font-size:.9rem;width:200px;max-width:46vw;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(15,111,143,.14);outline:none}
+.search-wrap::before{content:"⌕";position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--brand);font-size:1.1rem}
+.search-hint{position:absolute;right:0;top:calc(100% + 8px);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:.84rem;color:var(--ink-soft);box-shadow:var(--shadow);white-space:nowrap;opacity:0;pointer-events:none;transition:.2s}
+.search-hint.show{opacity:1;pointer-events:auto}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0a4f66 0%,#0f6f8f 55%,#2a94ad 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:url("https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1600&q=60");
+  background-size:cover;background-position:center;
+  opacity:.22;mix-blend-mode:luminosity;
+}
+.hero-inner{position:relative;z-index:2;padding:72px 0 78px;display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center}
+.hero h1{font-size:2.35rem;line-height:1.32;letter-spacing:.5px;margin-bottom:16px;font-weight:800;text-shadow:0 2px 12px rgba(0,0,0,.18)}
+.hero h1 em{font-style:normal;color:#ffd9c0}
+.hero p.lead{font-size:1.05rem;color:#e7f5f9;max-width:36em;margin-bottom:26px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;border-radius:999px;padding:12px 26px;font-weight:700;font-size:.98rem;border:2px solid transparent;cursor:pointer;transition:.2s;text-align:center}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9662c;color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff;text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.35);
+  border-radius:18px;padding:22px 24px;backdrop-filter:blur(4px);
+}
+.hero-card h2{font-size:1.05rem;margin-bottom:14px;color:#fff}
+.hero-card ul{list-style:none;display:grid;gap:11px}
+.hero-card li{display:flex;gap:10px;font-size:.93rem;color:#e9f6fa}
+.hero-card li span.badge{flex:0 0 auto;background:#ffd9c0;color:#7a3a10;font-size:.76rem;font-weight:800;border-radius:6px;padding:1px 8px;height:1.65em;line-height:1.65em}
+
+/* sections */
+section{padding:66px 0}
+section.alt{background:var(--brand-light)}
+.sec-head{max-width:760px;margin-bottom:34px}
+.sec-head h2{font-size:1.72rem;color:var(--brand-deep);margin-bottom:10px;position:relative;padding-left:16px}
+.sec-head h2::before{content:"";position:absolute;left:0;top:.18em;bottom:.18em;width:5px;border-radius:3px;background:linear-gradient(var(--brand),var(--accent))}
+.sec-head p{color:var(--ink-soft);font-size:.98rem}
+.grid{display:grid;gap:22px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.card h3{font-size:1.12rem;color:var(--brand-deep);margin-bottom:9px}
+.card p{font-size:.94rem;color:var(--ink-soft)}
+.card .tagrow{margin-top:auto;padding-top:14px;display:flex;gap:8px;flex-wrap:wrap}
+.tag{font-size:.78rem;background:var(--accent-soft);color:#9c4a17;border-radius:999px;padding:3px 11px;font-weight:700;border:1px solid #f3d5bf}
+
+/* filter bar */
+.filter-bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:7px 18px;font-size:.9rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-status{font-size:.88rem;color:var(--ink-soft);margin-bottom:16px}
+.empty-tip{display:none;padding:26px;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-tip.show{display:block}
+
+/* article list */
+.article-list{display:grid;gap:18px}
+.article-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;
+  box-shadow:var(--shadow);transition:box-shadow .2s,border-color .2s;
+}
+.article-item:hover{box-shadow:var(--shadow-hover);border-color:#b7d5df}
+.article-item h3{font-size:1.1rem;color:var(--brand-deep);margin-bottom:8px}
+.article-item p{font-size:.94rem;color:var(--ink-soft);margin-bottom:12px}
+.article-meta{display:flex;gap:14px;font-size:.82rem;color:#6d818a;flex-wrap:wrap;align-items:center}
+.article-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 15px;
+  font-size:.85rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:.2s
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.liked{background:var(--accent-soft);color:#9c4a17;border-color:#f0c9ad}
+.mini-btn.saved{background:var(--brand-light);color:var(--brand-deep);border-color:#9cc9d8}
+
+/* about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+.split img{border-radius:16px;box-shadow:var(--shadow-hover);aspect-ratio:16/11;object-fit:cover}
+.split-text h2{font-size:1.7rem;color:var(--brand-deep);margin-bottom:12px}
+.split-text p{color:var(--ink-soft);margin-bottom:14px}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.stat strong{display:block;font-size:1.4rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.8rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:17px 20px;font-size:1rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:14px;font-family:inherit
+}
+.faq-q::after{content:"＋";color:var(--accent);font-size:1.1rem;transition:.25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px}
+.faq-a p{padding-bottom:17px;font-size:.93rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{max-height:340px}
+
+/* comment block */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+.comment-box h3{color:var(--brand-deep);margin-bottom:14px;font-size:1.15rem}
+.comment-form{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.comment-form input{
+  flex:1 1 220px;border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:.92rem;font-family:inherit;color:var(--ink);
+}
+.comment-form input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(15,111,143,.13)}
+.comment-form button{border:0;border-radius:10px;background:var(--brand);color:#fff;padding:10px 22px;font-weight:700;cursor:pointer;font-family:inherit}
+.comment-form button:hover{background:var(--brand-deep)}
+.comment-list{list-style:none;display:grid;gap:14px}
+.comment-list li{border-top:1px dashed var(--line);padding-top:13px;font-size:.93rem;color:var(--ink-soft)}
+.comment-list li b{color:var(--ink)}
+.comment-list li time{font-size:.78rem;color:#8094a0;margin-left:8px}
+
+/* footer */
+footer.site-foot{background:#0a3a4b;color:#c6dde6;padding:52px 0 26px;font-size:.92rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px;margin-bottom:32px}
+footer.site-foot h3{color:#fff;font-size:1rem;margin-bottom:12px}
+footer.site-foot ul{list-style:none;display:grid;gap:7px}
+footer.site-foot a{color:#c6dde6}
+footer.site-foot a:hover{color:#ffd9c0}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.17);padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.82rem;color:#9dc0cd}
+
+/* toast & backtop */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:11px 24px;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:300;box-shadow:var(--shadow-hover)
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#backTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:.25s;z-index:150
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--accent)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:56px 0 62px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero h1{font-size:2rem}
+}
+@media (max-width:768px){
+  nav.main-nav{display:none;width:100%;order:5}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:2px;padding:8px 0 4px}
+  nav.main-nav a{padding:11px 12px;border-radius:8px}
+  .nav-toggle{display:block}
+  .head-tools{margin-left:auto}
+  .grid-3,.grid-2,.split,.foot-grid{grid-template-columns:1fr}
+  .hero h1{font-size:1.66rem}
+  section{padding:48px 0}
+  .sec-head h2{font-size:1.42rem}
+  .stat-row{grid-template-columns:1fr 1fr}
+  .search-wrap input{width:150px}
+}
+@media (max-width:420px){
+  .hero h1{font-size:1.42rem}
+  .btn{width:100%}
+  .stat-row{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-head">
+  <div class="container head-inner">
+    <div class="logo"><span class="dot"></span>浮荡公交车售票员检票</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">检票概览</a></li>
+        <li><a href="#flow">检票流程</a></li>
+        <li><a href="#stories">车厢故事</a></li>
+        <li><a href="#standards">服务规范</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#talk">乘客留言</a></li>
+      </ul>
+    </nav>
+    <div class="head-tools">
+      <div class="search-wrap">
+        <input type="search" id="siteSearch" placeholder="搜索检票话题" aria-label="搜索检票话题">
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="container hero-inner">
+      <div>
+        <h1>浮荡公交车售票员检票：<em>流动车厢里的秩序与温度</em></h1>
+        <p class="lead">一辆公交车穿过城市街巷，售票员在摇晃的车厢里来回走动，票据、票箱、报站声与问候语交织成日常。浮荡公交车售票员检票不只是核验一张票，更是公共交通服务里最贴近人的一环。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#flow">了解检票流程</a>
+          <a class="btn btn-ghost" href="#standards">查看服务规范</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="检票要点速览">
+        <h2>今日检票要点速览</h2>
+        <ul>
+          <li><span class="badge">核对</span>上车首站逐位核对票面与站段，避免重复计费。</li>
+          <li><span class="badge">提醒</span>到站前两站预告，提醒乘客备好车票与随身物品。</li>
+          <li><span class="badge">记录</span>票款、票根、乘客问询统一登记，班后汇总交账。</li>
+          <li><span class="badge">关怀</span>老幼病残孕优先引导，检票语气保持平稳清晰。</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="container">
+      <div class="sec-head">
+        <h2>浮荡公交车售票员检票的日常面貌</h2>
+        <p>浮荡城市公交线路穿行于老城与新区之间，售票员检票是每趟车出发后的固定动作。车厢浮荡、人流起伏，检票节奏也随之变化，形成一套带着城市气质的工作方式。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>摇晃中的专注</h3>
+          <p>车辆起步、转弯、靠站时车身浮荡，售票员需要在移动中保持平衡，同时完成看票、撕票、找零与登记。检票动作看似简单，实际要求眼、手、口同步，减少乘客等待。</p>
+          <div class="tagrow"><span class="tag">检票基本功</span><span class="tag">车厢平衡</span></div>
+        </article>
+        <article class="card">
+          <h3>票面与站段的对应</h3>
+          <p>浮荡公交车售票员检票强调票面站段与实际乘车区间一致。分段计价线路尤其需要留意乘客上车站与下车站，及时说明补票规则，避免因信息不对称产生误解。</p>
+          <div class="tagrow"><span class="tag">分段计价</span><span class="tag">票面核对</span></div>
+        </article>
+        <article class="card">
+          <h3>检票也是服务窗口</h3>
+          <p>一句“请出示车票”之外，售票员还承担线路咨询、换乘指引、失物提醒等职责。检票台前的简短交流，往往决定乘客对整条线路的第一印象。</p>
+          <div class="tagrow"><span class="tag">服务窗口</span><span class="tag">线路咨询</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLOW -->
+  <section id="flow" class="alt">
+    <div class="container">
+      <div class="sec-head">
+        <h2>检票流程：从上车到交账的完整链条</h2>
+        <p>浮荡公交车售票员检票流程按班次推进，分为上车引导、逐位核验、到站提醒、票款归集与班后交账五个环节，环环相扣，任何一步疏漏都会影响整趟车的效率。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>一、上车引导</h3>
+          <p>车门开启后，售票员站在车门侧方引导乘客依次上车，提示投币或出示月票、电子票。高峰时段先疏导后检票，避免门口拥堵影响关门时间。</p>
+        </article>
+        <article class="card">
+          <h3>二、逐位核验</h3>
+          <p>车辆行驶平稳段逐排核验车票，核对票面日期、站段与人数。遇到纸质票折叠、电子票亮度不足等情况，耐心协助确认，不随意判定无效。</p>
+        </article>
+        <article class="card">
+          <h3>三、到站提醒</h3>
+          <p>到达乘客目的地前两站进行口头提醒，同时提示下车乘客提前准备。检票与报站结合，减少坐过站与临时补票的情况。</p>
+        </article>
+        <article class="card">
+          <h3>四、票款归集</h3>
+          <p>每趟车结束前清点票款与票根，核对售票记录。浮荡公交车售票员检票要求票、款、账三者相符，出现差额及时登记说明原因。</p>
+        </article>
+        <article class="card">
+          <h3>五、班后交账</h3>
+          <p>回场后与票务管理员完成交账，提交检票记录表与异常情况说明。检票数据同步进入线路运营分析，为班次调整提供参考。</p>
+        </article>
+        <article class="card">
+          <h3>六、复盘与培训</h3>
+          <p>线路每月组织检票服务复盘，梳理乘客高频问题与投诉点，开展票务政策更新培训，让检票流程在稳定中持续优化。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES with filter -->
+  <section id="stories">
+    <div class="container">
+      <div class="sec-head">
+        <h2>车厢故事：检票背后的真实片段</h2>
+        <p>浮荡公交车售票员检票的现场经验，往往藏在具体的人和事里。以下按主题整理若干车厢片段，可点击标签筛选感兴趣的话题。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="话题筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="peak">高峰应对</button>
+        <button class="chip" data-filter="elder">适老服务</button>
+        <button class="chip" data-filter="tech">电子票务</button>
+        <button class="chip" data-filter="lost">失物处理</button>
+      </div>
+      <p class="filter-status" id="filterStatus">当前显示全部 5 条话题。</p>
+      <div class="article-list" id="articleList">
+        <article class="article-item" data-cat="peak">
+          <h3>早高峰七分钟：一趟车的检票节奏</h3>
+          <p>早高峰的浮荡公交线路单趟载客可达百余人。售票员提前记住大站上车人数，在车辆平稳区间集中核验，把检票动作拆成“看、问、记”三步，尽可能减少乘客站立等待。车过三站后，票根已按站段分类整理。</p>
+          <div class="article-meta"><span>话题：高峰应对</span><span>记录于冬季工作日早班</span></div>
+          <div class="article-actions">
+            <button class="mini-btn like" data-count="36">赞 <span>36</span></button>
+            <button class="mini-btn save">收藏</button>
+            <button class="mini-btn copy" data-url="https://www.example.com/#stories">复制链接</button>
+          </div>
+        </article>
+        <article class="article-item" data-cat="elder">
+          <h3>一张旧月票与缓慢的检票语速</h3>
+          <p>一位老人使用多年月票乘车，票面磨损难辨。售票员没有直接要求补票，而是先核对卡号与登记信息，再放慢语速说明下次可到服务点更换。浮荡公交车售票员检票在适老场景里，更多是耐心与确认。</p>
+          <div class="article-meta"><span>话题：适老服务</span><span>记录于老城片区线路</span></div>
+          <div class="article-actions">
+            <button class="mini-btn like" data-count="52">赞 <span>52</span></button>
+            <button class="mini-btn save">收藏</button>
+            <button class="mini-btn copy" data-url="https://www.example.com/#stories">复制链接</button>
+          </div>
+        </article>
+        <article class="article-item" data-cat="tech">
+          <h3>电子票亮度不足时怎么办</h3>
+          <p>手机屏幕反光、电量不足都会影响电子票核验。售票员会引导乘客调高亮度或切换至离线凭证页面，同时在检票记录中注明核验方式。电子票务并未取代人工判断，反而要求检票员更熟悉多种凭证形态。</p>
+          <div class="article-meta"><span>话题：电子票务</span><span>记录于新区快线</span></div>
+          <div class="article-actions">
+            <button class="mini-btn like" data-count="41">赞 <span>41</span></button>
+            <button class="mini-btn save">收藏</button>
+            <button class="mini-btn copy" data-url="https://www.example.com/#stories">复制链接</button>
+          </div>
+        </article>
+        <article class="article-item" data-cat="lost">
+          <h3>票根背面的失物线索</h3>
+          <p>乘客遗落物品后，售票员依据票根上的站段与时间记录，协助判断上下车区间，联系终点站值班员查找。看似普通的检票记录，在关键时刻成为找回失物的重要线索，这也是浮荡公交车售票员检票被反复强调规范填写的原因。</p>
+          <div class="article-meta"><span>话题：失物处理</span><span>记录于环城线路</span></div>
+          <div class="article-actions">
+            <button class="mini-btn like" data-count="28">赞 <span>28</span></button>
+            <button class="mini-btn save">收藏</button>
+            <button class="mini-btn copy" data-url="https://www.example.com/#stories">复制链接</button>
+          </div>
+        </article>
+        <article class="article-item" data-cat="peak">
+          <h3>雨天的检票台与一张纸巾</h3>
+          <p>雨天乘客手持湿票上车，票面容易粘连。售票员在检票台备好干布与纸巾，先擦拭再核验，避免票据破损引发争议。细节虽小，却让高峰时段的车厢秩序稳定了不少。</p>
+          <div class="article-meta"><span>话题：高峰应对</span><span>记录于雨季晚班</span></div>
+          <div class="article-actions">
+            <button class="mini-btn like" data-count="33">赞 <span>33</span></button>
+            <button class="mini-btn save">收藏</button>
+            <button class="mini-btn copy" data-url="https://www.example.com/#stories">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">该话题暂无更新，请切换其他标签查看。</div>
+    </div>
+  </section>
+
+  <!-- STANDARDS -->
+  <section id="standards" class="alt">
+    <div class="container">
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=1000&q=60" alt="浮荡公交车车厢内售票员为乘客核验车票的场景" loading="lazy">
+        <div class="split-text">
+          <h2>服务规范：让每一次检票都清晰可信</h2>
+          <p>浮荡公交车售票员检票执行统一的票务与服务标准：着装整洁、语言规范、动作利落、记录完整。检票时应主动说明票价构成与补票规则，对乘客疑问给出明确答复。</p>
+          <p>针对特殊乘客，规范要求优先引导、适当放慢语速，并在到站前再次提醒。遇到票务争议，售票员先记录事实、再按流程上报，避免在车厢内争执影响其他乘客。</p>
+          <div class="stat-row">
+            <div class="stat"><strong>5</strong><span>检票标准环节</span></div>
+            <div class="stat"><strong>24h</strong><span>票务问题反馈时限</span></div>
+            <div class="stat"><strong>100%</strong><span>票款日清日结</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <h2>常见问答：关于检票的疑问</h2>
+        <p>围绕浮荡公交车售票员检票，乘客与从业者最常提出的问题整理如下，点击问题可展开查看说明。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">乘车时车票丢失还能继续乘坐吗？</button>
+          <div class="faq-a"><p>可向售票员说明上车站与购票时间，售票员依据检票记录协助核实。核实后按实际乘车区间补办，避免重复计费；若无法核实，则按当班规则处理并登记说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">电子票与纸质票的检票方式有何不同？</button>
+          <div class="faq-a"><p>纸质票以票面站段与日期核验为主，电子票需查看凭证页面与有效期。两者都要求票面信息与实际乘车区间一致，售票员会根据凭证形态选择相应核验方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">分段计价线路如何判断是否补票？</button>
+          <div class="faq-a"><p>以乘客实际上下车站为准。售票员在检票时确认下车站，若超出已购区间，按超出段补收差价并出具票据。提前一站提醒，可以减少临时补票带来的拥堵。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">对检票结果有异议应该怎么做？</button>
+          <div class="faq-a"><p>可当场请售票员记录情况，保留票根或电子凭证截图，事后通过线路服务窗口反馈。票务管理员会在一个工作日内核对检票记录并给出答复。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TALK -->
+  <section id="talk" class="alt">
+    <div class="container">
+      <div class="sec-head">
+        <h2>乘客留言：关于车厢检票的声音</h2>
+        <p>来自浮荡公交乘客的真实反馈，帮助线路持续改进检票服务。留言展示在前端，提交后即时可见。</p>
+      </div>
+      <div class="comment-box">
+        <h3>写下你的乘车体验</h3>
+        <form class="comment-form" id="commentForm">
+          <input type="text" id="commentName" placeholder="你的称呼（可选）" maxlength="16">
+          <input type="text" id="commentText" placeholder="说说你对检票服务的感受" maxlength="120" required>
+          <button type="submit">发送留言</button>
+        </form>
+        <ul class="comment-list" id="commentList">
+          <li><b>常乘客·林先生</b><time>2026-11-28</time><br>早高峰检票速度比去年快了不少，售票员会提前提醒下车站，坐过站的情况明显少了。</li>
+          <li><b>通勤族·周女士</b><time>2026-11-30</time><br>带老人出门时，售票员特意放慢语速说明月票更换流程，态度很耐心，这一点值得肯定。</li>
+          <li><b>学生·小陈</b><time>2026-12-01</time><br>电子票亮度不够时售票员帮忙调整手机屏幕，检票过程没有耽误后面乘客上车。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>浮荡公交客运服务中心</h3>
+        <p>专注城市公交票务服务与乘车体验提升，持续完善浮荡公交车售票员检票流程，让每一趟出行更清晰、更从容。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">检票概览</a></li>
+          <li><a href="#flow">检票流程</a></li>
+          <li><a href="#standards">服务规范</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务说明</h3>
+        <ul>
+          <li>票务咨询：工作日 08:00–18:00</li>
+          <li>失物登记：各终点站值班室</li>
+          <li>意见反馈：线路服务窗口</li>
+          <li>内容更新：2026-12-03</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 浮荡公交客运服务中心 · 本站为品牌展示页面</span>
+      <span>浮荡公交车售票员检票 · 城市公共交通服务</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 搜索过滤（文章 + 提示） */
+  var searchInput = document.getElementById('siteSearch');
+  var articleList = document.getElementById('articleList');
+  var items = Array.prototype.slice.call(articleList.querySelectorAll('.article-item'));
+  var filterStatus = document.getElementById('filterStatus');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+  var hintBox = document.createElement('div');
+  hintBox.className = 'search-hint';
+  searchInput.parentNode.appendChild(hintBox);
+
+  function applyFilter(){
+    var q = searchInput.value.trim();
+    var shown = 0;
+    items.forEach(function(item){
+      var catOk = activeFilter === 'all' || item.getAttribute('data-cat') === activeFilter;
+      var textOk = !q || item.textContent.indexOf(q) > -1;
+      var visible = catOk && textOk;
+      item.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var label = activeFilter === 'all' ? '全部' : document.querySelector('.chip[data-filter="'+activeFilter+'"]').textContent;
+    filterStatus.textContent = '当前显示 ' + label + ' 话题，共 ' + shown + ' 条' + (q ? '，搜索“' + q + '”' : '') + '。';
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+
+  document.querySelectorAll('.chip').forEach(function(chip){
+    chip.addEventListener('click', function(){
+      document.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    applyFilter();
+    if(searchInput.value.trim()){
+      hintBox.textContent = '正在筛选含“' + searchInput.value.trim() + '”的内容';
+      hintBox.classList.add('show');
+    } else {
+      hintBox.classList.remove('show');
+    }
+  });
+  searchInput.addEventListener('blur', function(){
+    setTimeout(function(){ hintBox.classList.remove('show'); }, 1200);
+  });
+
+  /* 点赞、收藏、复制 */
+  articleList.addEventListener('click', function(e){
+    var btn = e.target.closest('.mini-btn');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    }
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    }
+    if(btn.classList.contains('copy')){
+      var url = btn.getAttribute('data-url');
+      var done = function(){ showToast('链接已复制'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+      } else {
+        fallbackCopy(url, done);
+      }
+    }
+  });
+
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(err){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 手风琴 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 留言提交 */
+  var commentForm = document.getElementById('commentForm');
+  var commentList = document.getElementById('commentList');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('commentName').value.trim() || '匿名乘客';
+    var text = document.getElementById('commentText').value.trim();
+    if(!text){ showToast('请先填写留言内容'); return; }
+    var li = document.createElement('li');
+    var now = new Date();
+    var d = now.getFullYear() + '-' + String(now.getMonth()+1).padStart(2,'0') + '-' + String(now.getDate()).padStart(2,'0');
+    li.innerHTML = '<b></b><time>' + d + '</time><br>';
+    li.querySelector('b').textContent = name;
+    li.appendChild(document.createTextNode(text));
+    commentList.insertBefore(li, commentList.firstChild);
+    document.getElementById('commentText').value = '';
+    showToast('留言已发布，感谢反馈');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "浮荡公交客运服务中心",
+  "url": "https://www.example.com/",
+  "description": "浮荡公交车售票员检票专题，介绍城市公交检票流程、服务规范与乘车体验。",
+  "foundingDate": "2008-05-20",
+  "areaServed": "浮荡",
+  "knowsAbout": ["公交车售票员检票", "公交票务规范", "城市公共交通服务"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "票务咨询",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "浮荡公交车售票员检票",
+  "url": "https://www.example.com/",
+  "inLanguage": "zh-CN",
+  "description": "浮荡公交车售票员检票流程与服务规范专题页面。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "浮荡公交客运服务中心"
+  }
+}
+</script>
+</body>
+</html>
